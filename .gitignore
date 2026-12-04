@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+cad/out/mesh_v2.npz
+cad/out/*.glb
+cfd/results/
+cfd/meshes/
+*.cas.h5
+*.dat.h5
+*.msh.h5
+.~*.lock
+cad/out/

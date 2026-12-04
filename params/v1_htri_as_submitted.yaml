@@ -1,0 +1,74 @@
+# v1: geometry exactly as rated in HTRI Xist 9.3.1 (final run, 10 Apr 2026) for the course report.
+# Source: HTRI input reprint, output summary, series summary and setting plan (report Appendix A).
+name: v1 (as submitted, HTRI)
+tema: AES
+n_shells_series: 2
+orientation: horizontal
+fluids: {tube: hot, shell: cold}
+hot_flow_kg_s: 8.6                # HTRI input (energy balance gives 8.574)
+tube:
+  od_mm: 19.05
+  wall_mm: 1.651                  # 16 BWG
+  length_m: 4.8
+  material: SS304
+  k_wall_W_mK: 16.2
+  layout_deg: 90
+  pitch_mm: 28.575                # pitch ratio 1.5
+  passes: 6
+  count_per_shell: 150
+  tubesheet_mm: 19.05
+shell:
+  id_mm: 457.2
+  od_mm: 473.07
+  otl_mm: 414.028                 # outer tube limit
+  material: SA-516-70 (carbon steel)
+baffles:
+  type: single-segmental
+  cut_pct: 35.0
+  orientation: perpendicular      # horizontal cut, vertical crossflow
+  spacing_central_mm: 200.0
+  spacing_inlet_mm: 608.23        # HTRI setting plan
+  spacing_outlet_mm: 753.67
+  count_per_shell: 18             # 19 crosspasses
+  thickness_mm: 6.35
+  shell_baffle_clearance_mm: 4.762  # diametral
+  tube_hole_dia_mm: 19.447          # tube-to-baffle diametral clearance 0.397 mm
+seal_strip_pairs: 2
+tie_rods: {count: 6, dia_mm: 9.525}
+pass_lane_mm: 9.525             # HTRI reports a 12.7 mm pass-lane width, but its 150 tube positions are
+                                 # reproduced only by a uniform 28.575 mm grid (9.525 mm edge gap at the lanes).
+nozzles:
+  shell_in_id_mm: 193.68
+  shell_out_id_mm: 193.68
+  tube_in_id_mm: 146.33
+  tube_out_id_mm: 146.33
+design:
+  pressure_kPag: 517.11
+  temp_shell_C: 82.22
+  temp_tube_C: 110.0
+  corrosion_allowance_mm: 1.587
+
+# What HTRI actually used for viscosity (input reprint p.25). The column unit is mN*s/m2 (mPa*s),
+# so these are 1000x too low. Kept here only to reproduce the HTRI run.
+htri_as_entered:
+  brine_mu_mPa_s: 0.0020          # should be 2.0
+  water_mu_mPa_s: 0.00080         # should be 0.80
+
+# HTRI final-run outputs (output summary p.27 / series summary p.28) used as reproduction targets.
+htri_results:
+  duty_MW: 1.6755
+  U_actual_W_m2K: 1015.7
+  U_required_W_m2K: 939.13
+  overdesign_pct: 8.15
+  area_eff_m2: 85.496
+  EMTD_C: 20.9
+  h_shell_W_m2K: 21849
+  h_tube_W_m2K: 66995
+  dP_shell_kPa: 4.024
+  dP_tube_kPa: 129.59
+  v_tube_m_s: [1.59, 2.05]
+  v_crossflow_m_s: [0.0892, 0.32]
+  stream_fractions: {A: 0.025, B: 0.729, C: 0.114, E: 0.081, F: 0.051}
+  resistance_pct: {shell: 4.65, tube: 1.83, fouling: 81.74, metal: 11.78}
+  intermediate_T: {water_C: 28.07, brine_C: 52.58}
+  weights_kg_per_shell: {bundle: 708, dry: 1517, wet: 2368}

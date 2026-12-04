@@ -1,0 +1,89 @@
+{
+  "base_overdesign_pct": 7.0419796476333785,
+  "cases": [
+    {
+      "case": "Brine fouling -20 %",
+      "overdesign_pct": 16.13180942370118,
+      "delta": 9.089829776067802,
+      "dP_tube_kPa": 124.58351070551409,
+      "dP_shell_kPa": 13.55541417007883
+    },
+    {
+      "case": "Water fouling -20 %",
+      "overdesign_pct": 9.886031191799116,
+      "delta": 2.8440515441657377,
+      "dP_tube_kPa": 124.58351070551409,
+      "dP_shell_kPa": 13.55541417007883
+    },
+    {
+      "case": "Shell h (correlation) -20 %",
+      "overdesign_pct": 1.8261256229967993,
+      "delta": -5.215854024636579,
+      "dP_tube_kPa": 124.58351070551409,
+      "dP_shell_kPa": 13.55541417007883
+    },
+    {
+      "case": "Tube h (correlation) -20 %",
+      "overdesign_pct": 1.898111875561015,
+      "delta": -5.143867772072364,
+      "dP_tube_kPa": 124.58351070551409,
+      "dP_shell_kPa": 13.55541417007883
+    },
+    {
+      "case": "Brine viscosity -20 %",
+      "overdesign_pct": 9.636159035327951,
+      "delta": 2.594179387694573,
+      "dP_tube_kPa": 118.20624150630479,
+      "dP_shell_kPa": 13.55541417007883
+    },
+    {
+      "case": "Brine fouling +20 %",
+      "overdesign_pct": -0.7281899501153211,
+      "delta": -7.7701695977486995,
+      "dP_tube_kPa": 124.58351070551409,
+      "dP_shell_kPa": 13.55541417007883
+    },
+    {
+      "case": "Water fouling +20 %",
+      "overdesign_pct": 4.341432463431882,
+      "delta": -2.700547184201496,
+      "dP_tube_kPa": 124.58351070551409,
+      "dP_shell_kPa": 13.55541417007883
+    },
+    {
+      "case": "Shell h (correlation) +20 %",
+      "overdesign_pct": 10.826569675940556,
+      "delta": 3.7845900283071776,
+      "dP_tube_kPa": 124.58351070551409,
+      "dP_shell_kPa": 13.55541417007883
+    },
+    {
+      "case": "Tube h (correlation) +20 %",
+      "overdesign_pct": 10.76978931210566,
+      "delta": 3.7278096644722813,
+      "dP_tube_kPa": 124.58351070551409,
+      "dP_shell_kPa": 13.55541417007883
+    },
+    {
+      "case": "Brine viscosity +20 %",
+      "overdesign_pct": 3.9023490476181255,
+      "delta": -3.139630600015253,
+      "dP_tube_kPa": 130.25505546480647,
+      "dP_shell_kPa": 13.55541417007883
+    },
+    {
+      "case": "Water flow and duty -10 %",
+      "overdesign_pct": 14.537238082491367,
+      "delta": 7.4952584348579885,
+      "dP_tube_kPa": 103.52390157941345,
+      "dP_shell_kPa": 11.061564422649194
+    },
+    {
+      "case": "Water flow and duty +10 %",
+      "overdesign_pct": 0.19253549727697994,
+      "delta": -6.8494441503563985,
+      "dP_tube_kPa": 147.36289848025288,
+      "dP_shell_kPa": 16.294875558031627
+    }
+  ]
+}

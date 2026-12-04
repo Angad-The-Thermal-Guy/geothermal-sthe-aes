@@ -1,0 +1,122 @@
+[
+  {
+    "quantity": "Shells in series",
+    "unit": "",
+    "v1_corrected": 2,
+    "v2": 2
+  },
+  {
+    "quantity": "Shell ID",
+    "unit": "mm",
+    "v1_corrected": 457.2,
+    "v2": 438.15
+  },
+  {
+    "quantity": "Tubes per shell",
+    "unit": "",
+    "v1_corrected": 150,
+    "v2": 204
+  },
+  {
+    "quantity": "Tube length",
+    "unit": "m",
+    "v1_corrected": 4.8,
+    "v2": 5.486
+  },
+  {
+    "quantity": "Layout / pitch",
+    "unit": "",
+    "v1_corrected": "90 deg / 28.575 mm",
+    "v2": "30 deg / 23.812 mm"
+  },
+  {
+    "quantity": "Baffle cut / central spacing",
+    "unit": "",
+    "v1_corrected": "35 % / 200 mm",
+    "v2": "25 % / 219 mm"
+  },
+  {
+    "quantity": "Effective area",
+    "unit": "m2",
+    "v1_corrected": 85.49611457649358,
+    "v2": 133.02526813619352
+  },
+  {
+    "quantity": "h tube",
+    "unit": "W/m2K",
+    "v1_corrected": 5165.979472419236,
+    "v2": 3876.331469287136
+  },
+  {
+    "quantity": "h shell (Bell-Delaware)",
+    "unit": "W/m2K",
+    "v1_corrected": 2314.8508950143287,
+    "v2": 3157.97569834836
+  },
+  {
+    "quantity": "U service",
+    "unit": "W/m2K",
+    "v1_corrected": 631.7457907056381,
+    "v2": 647.0457421475263
+  },
+  {
+    "quantity": "U required",
+    "unit": "W/m2K",
+    "v1_corrected": 943.3338211917471,
+    "v2": 604.4784899134963
+  },
+  {
+    "quantity": "Overdesign (constant props)",
+    "unit": "%",
+    "v1_corrected": -33.03051618487173,
+    "v2": 7.0419796476333785
+  },
+  {
+    "quantity": "Overdesign (IAPWS, shell by shell)",
+    "unit": "%",
+    "v1_corrected": -32.8460369089432,
+    "v2": 7.12787318730701
+  },
+  {
+    "quantity": "Water outlet with actual area",
+    "unit": "C",
+    "v1_corrected": 45.45558958977105,
+    "v2": 50.64900168409952
+  },
+  {
+    "quantity": "Tube-side dP (limit 150)",
+    "unit": "kPa",
+    "v1_corrected": 192.38784018682554,
+    "v2": 124.58351070551409
+  },
+  {
+    "quantity": "Shell-side dP (limit 50)",
+    "unit": "kPa",
+    "v1_corrected": 4.5173524283095885,
+    "v2": 13.55541417007883
+  },
+  {
+    "quantity": "Tube velocity (mean)",
+    "unit": "m/s",
+    "v1_corrected": 1.7230341439002934,
+    "v2": 1.2631594797262666
+  },
+  {
+    "quantity": "Dry weight, both shells",
+    "unit": "kg",
+    "v1_corrected": 3215.522361361384,
+    "v2": 4029.370479937745
+  },
+  {
+    "quantity": "Cost index (Hall)",
+    "unit": "-",
+    "v1_corrected": 31805.160162623586,
+    "v2": 39632.396630192
+  },
+  {
+    "quantity": "Pumping power",
+    "unit": "W",
+    "v1_corrected": 2212.7144627870134,
+    "v2": 1571.0240550442159
+  }
+]

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geothermal STHE (TEMA AES, 2 shells): interactive</title>
+<script type="module" src="https://unpkg.com/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<style>
+  :root { --ink:#191919; --ink2:#666; --line:#e7e7e7; --accent:#257de0; --bg:#f9f9f9; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
+  header { padding: 32px 24px 8px; max-width: 1100px; margin: 0 auto; }
+  h1 { font-size: 28px; margin: 0 0 6px; }
+  .sub { color: var(--ink2); margin: 0 0 18px; }
+  main { max-width: 1100px; margin: 0 auto; padding: 0 24px 48px; }
+  section { background:#fff; border:1px solid var(--line); border-radius:12px; padding:20px; margin: 18px 0; }
+  h2 { font-size: 18px; margin: 0 0 10px; }
+  model-viewer { width: 100%; height: 520px; background: linear-gradient(#ffffff,#eef1f4); border-radius: 8px; }
+  .kpis { display:grid; grid-template-columns: repeat(auto-fit, minmax(170px,1fr)); gap:12px; }
+  .kpi { border:1px solid var(--line); border-radius:10px; padding:12px; }
+  .kpi b { display:block; font-size: 22px; }
+  .kpi span { color: var(--ink2); font-size: 13px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { border-bottom: 1px solid var(--line); padding: 6px 8px; text-align: left; font-variant-numeric: tabular-nums; }
+  th { color: var(--ink2); font-weight: 600; }
+  .note { color: var(--ink2); font-size: 13px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Geothermal district-heating shell-and-tube exchanger</h1>
+  <p class="sub">TEMA AES · 2 shells in series · 1.67 MW · design, independent verification, re-optimisation, parametric CAD.
+  Source: <a href="https://github.com/YOUR-GITHUB-USERNAME/geothermal-sthe-aes">GitHub repository</a></p>
+</header>
+<main>
+  <section>
+    <div class="kpis">
+      <div class="kpi"><b>+7.0 %</b><span>overdesign (need at least 5 %); the submitted v1 was −33 % with correct viscosity</span></div>
+      <div class="kpi"><b>124.6 kPa</b><span>tube-side ΔP (limit 150)</span></div>
+      <div class="kpi"><b>13.6 kPa</b><span>shell-side ΔP (limit 50)</span></div>
+      <div class="kpi"><b>133.0 m²</b><span>effective area, 2 × 204 tubes</span></div>
+      <div class="kpi"><b>4,029 kg</b><span>dry weight, lightest feasible with stacked series</span></div>
+    </div>
+  </section>
+  <section>
+    <h2>3-D model (drag to orbit, scroll to zoom)</h2>
+    <model-viewer src="assets/sthe_v2.glb" alt="Two-shell AES heat exchanger" camera-controls auto-rotate
+      shadow-intensity="0.6" exposure="1.05" camera-orbit="-35deg 70deg auto" interaction-prompt="auto"></model-viewer>
+    <p class="note">Decimated for the web (about 445 k triangles). Full STEP and SolidCraft files are in <code>cad/</code>.</p>
+  </section>
+  <section>
+    <h2>Design sweep: 155,232 geometries (hover a point for its geometry)</h2>
+    <div id="sweep" style="height:540px"></div>
+    <p class="note">Grey: violates at least one constraint (sample). Blue: feasible. Orange: selected v2.</p>
+  </section>
+  <section>
+    <h2>v2 at a glance</h2>
+    <table>
+      <tr><th>Item</th><th>Value</th></tr>
+      <tr><td>Shell</td><td>NPS 18 STD pipe, ID 438.15 mm, 2 in series, stacked</td></tr>
+      <tr><td>Tubes</td><td>204 per shell, ¾ in 16 BWG SS304, 5.486 m, 30° at 23.8125 mm, 6 passes</td></tr>
+      <tr><td>Baffles</td><td>22 single-segmental, 25 % cut, 219.1 mm spacing</td></tr>
+      <tr><td>h tube / h shell / U</td><td>3,876 / 3,158 / 647 W/m²K (U required 604)</td></tr>
+      <tr><td>Water outlet (shell by shell, IAPWS)</td><td>50.6 °C</td></tr>
+    </table>
+  </section>
+</main>
+<script>
+  fetch("assets/sweep.json").then(r => r.json()).then(fig => {
+    Plotly.newPlot("sweep", fig.data, fig.layout, {responsive: true, displaylogo: false});
+  });
+</script>
+</body>
+</html>

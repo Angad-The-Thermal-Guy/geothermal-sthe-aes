@@ -1,0 +1,176 @@
+{
+  "geometry": {
+    "N_tubes_per_shell": 150,
+    "tubes_per_pass": [
+      27,
+      27,
+      21,
+      21,
+      27,
+      27
+    ],
+    "Dotl_mm": 414.028,
+    "Lbb_mm": 43.17199999999999,
+    "Nb": 18,
+    "Lbi_mm": 608.23,
+    "Lbo_mm": 753.67,
+    "Nss": 2,
+    "area_m2": 85.49611457649358,
+    "L_eff_m": 4.7619,
+    "Ds_mm": 457.2,
+    "Pt_mm": 28.575,
+    "layout": 90,
+    "passes": 6,
+    "Bc": 0.35,
+    "Lbc_mm": 200.0,
+    "L_m": 4.8
+  },
+  "table": [
+    {
+      "quantity": "Effective area (m2)",
+      "htri": 85.496,
+      "this_code": 85.49611457649358,
+      "diff_pct": 0.0001340138644945199
+    },
+    {
+      "quantity": "EMTD (C)",
+      "htri": 20.9,
+      "this_code": 20.793197507565367,
+      "diff_pct": -0.5110167102135521
+    },
+    {
+      "quantity": "Tube velocity (m/s)",
+      "htri": 1.8199999999999998,
+      "this_code": 1.7230341439002934,
+      "diff_pct": -5.327794291192667
+    },
+    {
+      "quantity": "Crossflow velocity, max (m/s)",
+      "htri": 0.32,
+      "this_code": 0.28713847944600746,
+      "diff_pct": -10.269225173122676
+    },
+    {
+      "quantity": "Required U (W/m2K)",
+      "htri": 939.13,
+      "this_code": 943.3338211917471,
+      "diff_pct": 0.4476293156162825
+    },
+    {
+      "quantity": "Actual U (W/m2K)",
+      "htri": 1015.7,
+      "this_code": 918.853363277117,
+      "diff_pct": -9.534964726088713
+    },
+    {
+      "quantity": "Overdesign (%)",
+      "htri": 8.15,
+      "this_code": -2.5951002036270876,
+      "diff_pct": -131.8417202899029
+    },
+    {
+      "quantity": "Shell-side dP (kPa)",
+      "htri": 4.024,
+      "this_code": 3.819038307098142,
+      "diff_pct": -5.0934814339427925
+    },
+    {
+      "quantity": "Tube-side dP (kPa)",
+      "htri": 129.59,
+      "this_code": 75.50626752630639,
+      "diff_pct": -41.734495311130196
+    },
+    {
+      "quantity": "Shell h (W/m2K)",
+      "htri": 21849,
+      "this_code": 17213.26469879419,
+      "diff_pct": -21.217150904873485
+    },
+    {
+      "quantity": "Tube h (W/m2K)",
+      "htri": 66995,
+      "this_code": 10661.844480345975,
+      "diff_pct": -84.08561164214348
+    },
+    {
+      "quantity": "Fouling share of 1/U (%)",
+      "htri": 81.74,
+      "this_code": 73.95287552827119,
+      "diff_pct": -9.526699867541966
+    },
+    {
+      "quantity": "Bundle weight per shell (kg)",
+      "htri": 708,
+      "this_code": 692.8385936570367,
+      "diff_pct": -2.1414415738648773
+    },
+    {
+      "quantity": "Dry weight per shell (kg)",
+      "htri": 1517,
+      "this_code": 1607.761180680692,
+      "diff_pct": 5.9829387396632905
+    }
+  ],
+  "rating": {
+    "mode": "htri_as_entered",
+    "name": "v1 (as submitted, HTRI)",
+    "n_shells": 2,
+    "N_tubes": 150,
+    "Ds_mm": 457.2,
+    "L_m": 4.8,
+    "do_mm": 19.05,
+    "passes": 6,
+    "layout": 90,
+    "Pt_mm": 28.575,
+    "Bc": 0.35,
+    "Lbc_mm": 200.0,
+    "Nb": 18,
+    "Lbi_mm": 608.23,
+    "Lbo_mm": 753.67,
+    "Nss": 2,
+    "Q_kW": 1677.0,
+    "m_hot": 8.6,
+    "LMTD": 24.663034623764318,
+    "F": 0.8430916075319405,
+    "EMTD": 20.793197507565367,
+    "area_m2": 85.49611457649358,
+    "U": 918.853363277117,
+    "U_clean": 3527.6575895140663,
+    "U_req": 943.3338211917471,
+    "overdesign_pct": -2.5951002036270876,
+    "h_tube": 10661.844480345975,
+    "h_shell": 17213.26469879419,
+    "h_shell_ideal": 28453.991579160866,
+    "h_shell_kern": 9521.844428239798,
+    "Jc": 0.861825187801012,
+    "Jl": 0.8431059008010897,
+    "Jb": 0.9784116794158888,
+    "Js": 0.8509364139213915,
+    "Jr": 1.0,
+    "J_total": 0.6049507905035314,
+    "Re_tube": 13906350.120297685,
+    "Pr_tube": 0.013,
+    "Re_shell": 6810135.1016408205,
+    "v_tube": 1.7230341439002934,
+    "v_cross": 0.28713847944600746,
+    "dP_tube_kPa": 75.50626752630639,
+    "dP_tube_friction_kPa": 43.17136187452908,
+    "dP_tube_returns_kPa": 31.95221218950991,
+    "dP_tube_nozzles_kPa": 0.38269346226740847,
+    "dP_shell_kPa": 3.819038307098142,
+    "dP_shell_cross_kPa": 0.5323534829374225,
+    "dP_shell_window_kPa": 3.0910022977403666,
+    "dP_shell_ends_kPa": 0.022177103927095695,
+    "dP_shell_nozzles_kPa": 0.17350542249325734,
+    "R_shell_film_pct": 5.338053991242485,
+    "R_shell_fouling_pct": 18.37706726554234,
+    "R_wall_pct": 10.283893417516182,
+    "R_tube_fouling_pct": 55.575808262728856,
+    "R_tube_film_pct": 10.425177062970144,
+    "R_shell_film": 5.809473202779779e-05,
+    "R_shell_fouling": 0.0002,
+    "R_wall": 0.00011192094221474447,
+    "R_tube_fouling": 0.0006048387096774194,
+    "R_tube_film": 0.00011345855040230195
+  }
+}

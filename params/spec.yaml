@@ -1,0 +1,30 @@
+# Design basis: MIE1132H final project brief (Winter 2026) + engineering assumptions.
+# Values marked `given` come from the course brief; everything else is an assumption with a source.
+duty_basis: water_side            # Q = m_w * cp_w * (T_out - T_in)
+hot:                              # geothermal brine (given)
+  name: Geothermal brine
+  T_in_C: 80.0                    # given
+  T_out_C: 30.0                   # given
+  dP_allow_kPa: 150.0             # given
+  fouling_m2K_W: 0.0005           # given
+  cp_J_kgK: 3900.0                # given
+  mu_Pa_s: 0.002                  # given (0.002 N*s/m2 = 2.0 mPa*s)
+  k_W_mK: 0.6                     # given
+  rho_kg_m3: 1025.0               # given
+cold:                             # district heating water
+  name: District heating water
+  T_in_C: 10.0                    # given
+  T_out_C: 50.0                   # given
+  m_kg_s: 10.0                    # given
+  dP_allow_kPa: 50.0              # given
+  fouling_m2K_W: 0.0002           # assumption: treated closed-loop water (TEMA / Serth & Lestina)
+  props_constant:                 # assumption used for v1 (bulk mean 30 C)
+    cp_J_kgK: 4180.0
+    mu_Pa_s: 0.00080
+    k_W_mK: 0.613
+    rho_kg_m3: 996.0
+constraints:
+  max_tube_length_m: 6.096        # given
+  overdesign_min_pct: 5.0         # design practice (5-10 %)
+  tube_velocity_m_s: [1.0, 3.0]   # Serth & Lestina guideline; >=1 m/s limits brine fouling
+objective: minimise exchanger weight and cost   # given

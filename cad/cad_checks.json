@@ -1,0 +1,87 @@
+{
+  "n_bodies": 666,
+  "design_checks": {
+    "tubes_per_shell": {
+      "cad": 204,
+      "design": 204,
+      "ok": true
+    },
+    "tube_position_max_error_mm": {
+      "cad": 9.947598300641403e-14,
+      "ok": true
+    },
+    "tube_length_mm": {
+      "cad": 5486.0,
+      "design": 5486.0,
+      "ok": 1.0
+    },
+    "area_m2": {
+      "cad": 133.02526813619352,
+      "design": 133.02526813619352,
+      "ok": 1.0
+    },
+    "baffles_per_shell": {
+      "cad": 22,
+      "design": 22,
+      "ok": true
+    },
+    "central_spacing_mm": {
+      "cad_min": 219.09999999999945,
+      "cad_max": 219.10000000000036,
+      "design": 219.1,
+      "ok": true
+    },
+    "inlet_spacing_mm": {
+      "cad": 423.4,
+      "design": 423.4,
+      "ok": 1.0
+    },
+    "baffle_cut_pct": {
+      "cad": 24.999999999996504,
+      "design": 25.0,
+      "ok": 1.0
+    },
+    "outer_tube_limit_mm": {
+      "cad": 393.4585239147913,
+      "design": 395.32514999999995,
+      "ok": true
+    }
+  },
+  "mass_kg": {
+    "by_part": {
+      "Tube": 1601.8,
+      "Shell": 1369.3,
+      "Saddle": 246.5,
+      "Channel": 246.3,
+      "StackingSupport": 177.4,
+      "Baffle": 148.0,
+      "ShellCover": 138.0,
+      "TieRod": 132.2,
+      "ChannelCover": 122.9,
+      "StationaryTubesheet": 59.3,
+      "ChannelPassPartitions": 47.9,
+      "SealingStrip": 33.0,
+      "FloatingHeadCover": 29.6,
+      "FrontGirth": 26.9,
+      "RearGirth": 24.6,
+      "FloatingTubesheet": 21.8,
+      "FloatingHeadPassPartitions": 12.8,
+      "SplitBackingRing": 12.2,
+      "FH": 1.8
+    },
+    "total_cad": 4452.23900218261,
+    "weight_model_two_shells": 4029.370479937745,
+    "diff_pct": 10.4946547941007
+  },
+  "interference": {
+    "pairs_checked": 10948,
+    "clashes": [],
+    "ok": true,
+    "seconds": 290.3931770324707
+  },
+  "mesh": {
+    "vertices": 1588404,
+    "triangles": 1595902
+  },
+  "seconds": 423.4148654937744
+}
